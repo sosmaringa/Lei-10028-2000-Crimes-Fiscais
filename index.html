@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lei nº 10.028, de 2000 — Áudio completo</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 32px 20px; background: #eff6ff; color: #333; }
+h1 { text-align: center; }
+p.intro { text-align: center; }
+.parte { background: #fff; border: 2px solid #2563eb; border-radius: 16px; padding: 20px; margin: 20px 0; }
+.parte h2 { margin: 0 0 8px 0; }
+.parte p { margin: 0 0 12px 0; color: #555; }
+audio { width: 100%; }
+.trecho { font-size: 14px; color: #2563eb; margin: 8px 0 0 0; }
+a.baixar { display: inline-block; margin-top: 12px; color: #2563eb; }
+</style>
+</head>
+<body>
+<h1>⚖️ Lei nº 10.028, de 2000</h1>
+<p class="intro">Crimes Fiscais em áudio — 13min no total, do art. 1º ao art. 6º, em uma única parte.</p>
+
+<div class="parte">
+<h2>Parte única — 13min</h2>
+<p>Do Artigo um. ao Artigo seis. (final), aproximadamente.</p>
+<audio controls preload="none" id="audio-1"></audio>
+<p class="trecho" id="trecho-1">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="lei-10028-parte-1-de-1.mp3" download>Baixar esta parte (MP3, ~3 MB)</a>
+</div>
+
+<p class="intro">Texto oficial: Lei nº 10.028, de 19 de outubro de 2000 (altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, a Lei nº 1.079, de 10 de abril de 1950, e o Decreto-Lei nº 201, de 27 de fevereiro de 1967 — crimes fiscais) — texto compilado. Não há itens vetados nem revogados no texto do Planalto. Os trechos inalterados omitidos com linhas de pontos no texto oficial são anunciados como "Reticências"; as notas editoriais (AC) e (NR) não foram lidas.</p>
+
+<script>
+function montarParte(n, arquivos) {
+  var audio = document.getElementById('audio-' + n);
+  var rotulo = document.getElementById('trecho-' + n);
+  var i = 0;
+  audio.src = arquivos[0];
+  audio.addEventListener('ended', function () {
+    if (i + 1 < arquivos.length) {
+      i++;
+      audio.src = arquivos[i];
+      rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — continuando a parte ' + n + '.';
+      audio.play();
+    } else {
+      rotulo.textContent = 'Parte ' + n + ' terminada.';
+    }
+  });
+  audio.addEventListener('play', function () {
+    rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — tocando.';
+  });
+}
+montarParte(1, ['lei-10028-parte-1-de-1.mp3']);
+</script>
+</body>
+</html>

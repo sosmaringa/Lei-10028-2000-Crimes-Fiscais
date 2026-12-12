@@ -1,5 +1,7 @@
 # Lei nº 10.028, de 2000 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 10.028, de 19 de outubro de 2000 (altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, a Lei nº 1.079, de 10 de abril de 1950, e o Decreto-Lei nº 201, de 27 de fevereiro de 1967 — crimes fiscais) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-10028-2000-Crimes-Fiscais/
